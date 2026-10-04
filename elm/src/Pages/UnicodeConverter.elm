@@ -78,7 +78,7 @@ update msg _ =
                             Err error ->
                                 error
             in
-            Model hex string
+            Model (String.toUpper hex) string
 
         GotString string ->
             let
