@@ -1,0 +1,110 @@
+div.exercise p {
+  margin-left: 20px;
+  display: inline-block;
+}
+
+div.exercise p:empty {
+  display: none;
+}
+
+div.question {
+  display: inline-block;
+}
+
+div.answer {
+  display: none;
+  padding-left: 2rem;
+}
+
+/* https://stackoverflow.com/questions/5210033/using-only-css-show-div-on-hover-over-another-element#5210074 */
+div:hover + div.answer {
+  display: inline-block;
+}
+
+/* For safari compatibility */
+.color-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  margin-top: -6px; /* center on track */
+  cursor: pointer;
+}
+
+.color-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  background: #ddd;
+  border-radius: 999px;
+}
+
+/* RGB slider page */
+.rgb {
+  background-color: black;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 50px;
+}
+
+.rgb-sliders {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 20px 30px 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+
+.rgb-slider {
+  display: flex;
+  flex-direction: column;
+  padding-left: 50px;
+  gap: 8px;
+}
+
+.color-slider.red {
+  accent-color: red;
+}
+
+.color-slider.green {
+  accent-color: green;
+}
+
+.color-slider.blue {
+  accent-color: blue;
+}
+
+.rgb-circles {
+  position: relative;
+  width: min(95vw, 95vh);
+  height: min(95vw, 95vh);
+}
+
+.rgb-circle {
+  position: absolute;
+  border-radius: 50%;
+  mix-blend-mode: screen;
+  width: min(55vw, 55vh);
+  height: min(55vw, 55vh);
+  border-color: white;
+  border-style: dotted;
+  transform: translate(-50%, -50%);
+}
+
+.rgb-circle.red {
+  left: 40%;
+  top: 40%;
+}
+
+.rgb-circle.green {
+  left: 60%;
+  top: 40%;
+}
+
+.rgb-circle.blue {
+  left: 50%;
+  top: 60%;
+}

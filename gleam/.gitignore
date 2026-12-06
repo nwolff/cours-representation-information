@@ -1,0 +1,9 @@
+*.beam
+*.ez
+/build
+/dist
+erl_crash.dump
+
+#Added automatically by Lustre Dev Tools
+/.lustre
+/dist

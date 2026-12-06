@@ -1,0 +1,39 @@
+name = "representation_information"
+version = "1.0.0"
+target = "javascript"
+gleam = ">= 1.11.0"
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+lustre = ">= 5.0.0 and < 6.0.0"
+modem = ">= 2.0.0 and < 3.0.0"
+prng = ">= 6.0.0 and < 7.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"
+lustre_dev_tools = ">= 2.0.0 and < 3.0.0"
+simplifile = ">= 2.7.0 and < 3.0.0"
+
+[tools.lustre.build]
+minify = true
+outdir = "dist"
+
+[tools.lustre.html]
+lang = "fr"
+title = "Cours représentation information"
+meta = [
+  { http-equiv = "X-UA-Compatible", content = "IE=edge" },
+]
+links = [
+  { rel = "icon", href = "/favicon.ico" },
+]
+stylesheets = [
+  { href = "/bootstrap.min.css" },
+  { href = "/style.css" },
+]
+# Raw html: the `scripts` option only keeps the `src` and `type` attributes,
+# and umami needs `data-website-id`.
+body = """
+<div id="app"></div>
+<script defer src="https://eu.umami.is/script.js" data-website-id="e99cbf71-f7c3-4e75-9949-da2930855cb6"></script>
+"""
